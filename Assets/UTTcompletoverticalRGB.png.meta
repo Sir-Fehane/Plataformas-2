@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 945649b912ee5b64c8c5c5ac70e79155
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4125823015534697214
+    second: UTTcompletoverticalRGB_0
+  - first:
+      213: 7807812302189951531
+    second: UTTcompletoverticalRGB_1
+  - first:
+      213: 8979572599024129454
+    second: UTTcompletoverticalRGB_2
+  - first:
+      213: -7865234918245572909
+    second: UTTcompletoverticalRGB_3
+  - first:
+      213: 9197594812712880939
+    second: UTTcompletoverticalRGB_4
+  - first:
+      213: 6110351836547063340
+    second: UTTcompletoverticalRGB_5
+  - first:
+      213: -8053145353835975485
+    second: UTTcompletoverticalRGB_6
+  - first:
+      213: -2854059695617912498
+    second: UTTcompletoverticalRGB_7
+  - first:
+      213: 7453108256464848303
+    second: UTTcompletoverticalRGB_8
+  - first:
+      213: 8597557296302150162
+    second: UTTcompletoverticalRGB_9
+  - first:
+      213: 928405928801246185
+    second: UTTcompletoverticalRGB_10
+  - first:
+      213: -6022540614523023857
+    second: UTTcompletoverticalRGB_11
+  - first:
+      213: 9162502182067993412
+    second: UTTcompletoverticalRGB_12
+  - first:
+      213: 8833030630176244525
+    second: UTTcompletoverticalRGB_13
+  - first:
+      213: -1661480198635438931
+    second: UTTcompletoverticalRGB_14
+  - first:
+      213: 6656967480238364505
+    second: UTTcompletoverticalRGB_15
+  - first:
+      213: 7681341309248235499
+    second: UTTcompletoverticalRGB_16
+  - first:
+      213: 7932167140482367883
+    second: UTTcompletoverticalRGB_17
+  - first:
+      213: -3081651563645356789
+    second: UTTcompletoverticalRGB_18
+  - first:
+      213: 537485326945921902
+    second: UTTcompletoverticalRGB_19
+  - first:
+      213: -9022914640406796880
+    second: UTTcompletoverticalRGB_20
+  - first:
+      213: 4635338034791464192
+    second: UTTcompletoverticalRGB_21
+  - first:
+      213: -6491434016039907778
+    second: UTTcompletoverticalRGB_22
+  - first:
+      213: 3338396974526960870
+    second: UTTcompletoverticalRGB_23
+  - first:
+      213: -1998414291920675964
+    second: UTTcompletoverticalRGB_24
+  - first:
+      213: 8892799553189075645
+    second: UTTcompletoverticalRGB_25
+  - first:
+      213: -2143820957124829052
+    second: UTTcompletoverticalRGB_26
+  - first:
+      213: 4538558523315705105
+    second: UTTcompletoverticalRGB_27
+  - first:
+      213: 315950675437078740
+    second: UTTcompletoverticalRGB_28
+  - first:
+      213: 1039601865910983717
+    second: UTTcompletoverticalRGB_29
+  - first:
+      213: 2153565333739037482
+    second: UTTcompletoverticalRGB_30
+  - first:
+      213: -3223504419769924832
+    second: UTTcompletoverticalRGB_31
+  - first:
+      213: 7569253685357916378
+    second: UTTcompletoverticalRGB_32
+  - first:
+      213: 4884528517866280237
+    second: UTTcompletoverticalRGB_33
+  - first:
+      213: 4222929727244869742
+    second: UTTcompletoverticalRGB_34
+  - first:
+      213: 3322001482235747786
+    second: UTTcompletoverticalRGB_35
+  - first:
+      213: -3158928498568092221
+    second: UTTcompletoverticalRGB_36
+  - first:
+      213: 6271460929911124329
+    second: UTTcompletoverticalRGB_37
+  - first:
+      213: 2732758324460557830
+    second: UTTcompletoverticalRGB_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_0
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 238
+        width: 599
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2056ce0b3d12eb6c0800000000000000
+      internalID: -4125823015534697214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_1
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 239
+        width: 294
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2af4f8dbebea5c60800000000000000
+      internalID: 7807812302189951531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 77
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea51aa7f3b9dd9c70800000000000000
+      internalID: 8979572599024129454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 144
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de59fe738219d290800000000000000
+      internalID: -7865234918245572909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_4
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 144
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b0abf40cb64af70800000000000000
+      internalID: 9197594812712880939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_5
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 77
+        width: 49
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e1b0e0f945cc450800000000000000
+      internalID: 6110351836547063340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_6
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 77
+        width: 49
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cce404d7fa7d3090800000000000000
+      internalID: -8053145353835975485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_7
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 79
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e415fea04d75468d0800000000000000
+      internalID: -2854059695617912498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_8
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 79
+        width: 16
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa54e139872ce6760800000000000000
+      internalID: 7453108256464848303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_9
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 143
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21258262fc8a05770800000000000000
+      internalID: 8597557296302150162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_10
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 144
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb9099f54c52ec00800000000000000
+      internalID: 928405928801246185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_11
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 77
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e0ef94833ab6ca0800000000000000
+      internalID: -6022540614523023857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_12
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 79
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b77e7803fb72f70800000000000000
+      internalID: 9162502182067993412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_13
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 143
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23ccc90f8a359a70800000000000000
+      internalID: 8833030630176244525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_14
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 79
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac3dfeef8c31f8e0800000000000000
+      internalID: -1661480198635438931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 79
+        width: 15
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9575fe437ac426c50800000000000000
+      internalID: 6656967480238364505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_16
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 79
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be76648293b999a60800000000000000
+      internalID: 7681341309248235499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_17
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 77
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b814a73ecf7b41e60800000000000000
+      internalID: 7932167140482367883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_18
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 79
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05346bea36cb35d0800000000000000
+      internalID: -3081651563645356789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_19
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 77
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ba890ae08857700800000000000000
+      internalID: 537485326945921902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_20
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 79
+        width: 15
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5a1e3a0fa28c280800000000000000
+      internalID: -9022914640406796880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_21
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 77
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d3a913267045040800000000000000
+      internalID: 4635338034791464192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_22
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 77
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ecd0fc72bc9e5a0800000000000000
+      internalID: -6491434016039907778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_23
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 77
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e41be95c5e545e20800000000000000
+      internalID: 3338396974526960870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_24
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 79
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b11002ac43444e0800000000000000
+      internalID: -1998414291920675964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_25
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 77
+        width: 52
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba569ad312996b70800000000000000
+      internalID: 8892799553189075645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_26
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 77
+        width: 51
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480698ca23e9f32e0800000000000000
+      internalID: -2143820957124829052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_27
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 56
+        width: 49
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115dd8e3ee23cfe30800000000000000
+      internalID: 4538558523315705105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_28
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 79
+        width: 15
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8c8ff177b726400800000000000000
+      internalID: 315950675437078740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_29
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 77
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c157593686d6e00800000000000000
+      internalID: 1039601865910983717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_30
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 77
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a236c1ec24003ed10800000000000000
+      internalID: 2153565333739037482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_31
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 77
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02346bf1fcfc343d0800000000000000
+      internalID: -3223504419769924832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_32
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 77
+        width: 51
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0339a8f146b0960800000000000000
+      internalID: 7569253685357916378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_33
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 79
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d255fa2cec459c340800000000000000
+      internalID: 4884528517866280237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_34
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 79
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e602edf763cda9a30800000000000000
+      internalID: 4222929727244869742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_35
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 77
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd9bf35fbe1a1e20800000000000000
+      internalID: 3322001482235747786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_36
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 77
+        width: 51
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5adfb644b3924d0800000000000000
+      internalID: -3158928498568092221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_37
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 79
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961f716fc74b80750800000000000000
+      internalID: 6271460929911124329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UTTcompletoverticalRGB_38
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 14
+        width: 1676
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6069672a735bce520800000000000000
+      internalID: 2732758324460557830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UTTcompletoverticalRGB_0: -4125823015534697214
+      UTTcompletoverticalRGB_1: 7807812302189951531
+      UTTcompletoverticalRGB_10: 928405928801246185
+      UTTcompletoverticalRGB_11: -6022540614523023857
+      UTTcompletoverticalRGB_12: 9162502182067993412
+      UTTcompletoverticalRGB_13: 8833030630176244525
+      UTTcompletoverticalRGB_14: -1661480198635438931
+      UTTcompletoverticalRGB_15: 6656967480238364505
+      UTTcompletoverticalRGB_16: 7681341309248235499
+      UTTcompletoverticalRGB_17: 7932167140482367883
+      UTTcompletoverticalRGB_18: -3081651563645356789
+      UTTcompletoverticalRGB_19: 537485326945921902
+      UTTcompletoverticalRGB_2: 8979572599024129454
+      UTTcompletoverticalRGB_20: -9022914640406796880
+      UTTcompletoverticalRGB_21: 4635338034791464192
+      UTTcompletoverticalRGB_22: -6491434016039907778
+      UTTcompletoverticalRGB_23: 3338396974526960870
+      UTTcompletoverticalRGB_24: -1998414291920675964
+      UTTcompletoverticalRGB_25: 8892799553189075645
+      UTTcompletoverticalRGB_26: -2143820957124829052
+      UTTcompletoverticalRGB_27: 4538558523315705105
+      UTTcompletoverticalRGB_28: 315950675437078740
+      UTTcompletoverticalRGB_29: 1039601865910983717
+      UTTcompletoverticalRGB_3: -7865234918245572909
+      UTTcompletoverticalRGB_30: 2153565333739037482
+      UTTcompletoverticalRGB_31: -3223504419769924832
+      UTTcompletoverticalRGB_32: 7569253685357916378
+      UTTcompletoverticalRGB_33: 4884528517866280237
+      UTTcompletoverticalRGB_34: 4222929727244869742
+      UTTcompletoverticalRGB_35: 3322001482235747786
+      UTTcompletoverticalRGB_36: -3158928498568092221
+      UTTcompletoverticalRGB_37: 6271460929911124329
+      UTTcompletoverticalRGB_38: 2732758324460557830
+      UTTcompletoverticalRGB_4: 9197594812712880939
+      UTTcompletoverticalRGB_5: 6110351836547063340
+      UTTcompletoverticalRGB_6: -8053145353835975485
+      UTTcompletoverticalRGB_7: -2854059695617912498
+      UTTcompletoverticalRGB_8: 7453108256464848303
+      UTTcompletoverticalRGB_9: 8597557296302150162
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
