@@ -11,6 +11,7 @@ public class PlayerScript : MonoBehaviour
     public GameObject corazon1;
     public GameObject corazon2;
     public GameObject corazon3;
+    public SoundScript soundScript;
 
     float timer;
     int level_timer;
@@ -57,6 +58,10 @@ public class PlayerScript : MonoBehaviour
         corazones = 3;
         actualizarUI();
 
+        if (soundScript == null)
+        {
+            soundScript = FindFirstObjectByType<SoundScript>();
+        }
     }
 
     // Update is called once per frame
@@ -123,16 +128,19 @@ public class PlayerScript : MonoBehaviour
                 {
                     double_jump = true;
                     rigidbody.linearVelocity = new Vector2(rigidbody.linearVelocity.x, 4);
+                    soundScript.PlayAudioSalto();
                 }
                 else if (isGrounded())
                 {
                     double_jump = true;
                     rigidbody.linearVelocity = new Vector2(rigidbody.linearVelocity.x, 15f);
+                    soundScript.PlayAudioSalto();
                 }
                 else if (double_jump)
                 {
                     double_jump = false;
                     rigidbody.linearVelocity = new Vector2(rigidbody.linearVelocity.x, 15f);
+                    soundScript.PlayAudioSalto();
                 }
             }
         }
@@ -175,6 +183,7 @@ public class PlayerScript : MonoBehaviour
         {
             control = false;
             collision.gameObject.GetComponent<Animator>().SetTrigger("metaend");
+            soundScript.PlayAudioMeta();
         }
 
         if (collision.gameObject.tag == "Apple")
@@ -189,6 +198,7 @@ public class PlayerScript : MonoBehaviour
             }
 
             actualizarUI();
+            soundScript.PlayAudioFruta();
             Destroy(collision.gameObject);
         }
 
@@ -200,6 +210,7 @@ public class PlayerScript : MonoBehaviour
                 actualizarUI();
             }
 
+            soundScript.PlayAudioFruta();
             Destroy(collision.gameObject);
         }
 
@@ -215,6 +226,7 @@ public class PlayerScript : MonoBehaviour
         {
             collision.gameObject.GetComponent<Animator>().SetInteger("trampestado", 1);
             rigidbody.linearVelocity = new Vector2(rigidbody.linearVelocity.x, 35f);
+            soundScript.PlayAudioTrampolin();
         }
     }
 
@@ -254,6 +266,7 @@ public class PlayerScript : MonoBehaviour
             {
                 collision.gameObject.GetComponent<Animator>().SetTrigger("rinoend");
                 rigidbody.linearVelocity = new Vector2(rigidbody.linearVelocity.x, 15);
+                soundScript.PlayAudioEnemyDestroy();
             }
             else
             {
@@ -261,10 +274,12 @@ public class PlayerScript : MonoBehaviour
                 actualizarUI();
                 if (corazones <= 0)
                 {
+                    soundScript.PlayAudioPlayerDies();
                     animator.SetTrigger("delete");
                 }
                 else
                 {
+                    soundScript.PlayAudioDano();
                     control = false;
                     hit = true;
                     animator.SetInteger("estado", 5);
@@ -282,6 +297,7 @@ public class PlayerScript : MonoBehaviour
 
         if (collision.gameObject.tag == "Limite" || collision.gameObject.tag == "Spikehead")
         {
+            soundScript.PlayAudioPlayerDies();
             animator.SetTrigger("delete");
         }
 
@@ -305,7 +321,12 @@ public class PlayerScript : MonoBehaviour
             actualizarUI();
             if (corazones <= 0)
             {
+                soundScript.PlayAudioPlayerDies();
                 animator.SetTrigger("delete");
+            }
+            else
+            {
+                soundScript.PlayAudioDano();
             }
 
         }
@@ -323,9 +344,11 @@ public class PlayerScript : MonoBehaviour
                 rigidbody.linearVelocity = new Vector2(-10f, 4f);
             }
             corazones--;
+            soundScript.PlayAudioDano();
             actualizarUI();
             if (corazones <= 0)
             {
+                soundScript.PlayAudioPlayerDies();
                 animator.SetTrigger("delete");
             }
 
