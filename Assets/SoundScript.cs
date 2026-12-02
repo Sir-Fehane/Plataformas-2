@@ -41,4 +41,9 @@ public class SoundScript : MonoBehaviour
     {
         audio_sfx.PlayOneShot(audioClips[6]);
     }
+    
+    public void PlayAudioEnterLevel()
+    {
+        audio_sfx.PlayOneShot(audioClips[7]);
+    }
 }

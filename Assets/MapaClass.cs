@@ -10,9 +10,15 @@ public class MapaClass : MonoBehaviour
     int current_progress;
     int level_select;
     Animator animator;
+
+    public SoundScript soundScript;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if (soundScript == null)
+        {
+            soundScript = FindFirstObjectByType<SoundScript>();
+        }
         animator = GetComponent<Animator>();
 
         current_progress = PlayerPrefs.GetInt("current_progress");
@@ -98,6 +104,7 @@ public class MapaClass : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Return))
             {
                 animator.SetTrigger("enter");
+                soundScript.PlayAudioEnterLevel();
             }
         }
 
@@ -123,6 +130,7 @@ public class MapaClass : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Return))
             {
                 animator.SetTrigger("enter");
+                soundScript.PlayAudioEnterLevel();
             }
         }
 
@@ -148,6 +156,7 @@ public class MapaClass : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Return))
             {
                 animator.SetTrigger("enter");
+                soundScript.PlayAudioEnterLevel();
             }
         }
 
@@ -169,12 +178,14 @@ public class MapaClass : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Return))
             {
                 animator.SetTrigger("enter");
+                soundScript.PlayAudioEnterLevel();
             }
         }
     }
 
     public void enterLevel()
     {
+
         switch(level_select)
         {
             case 1:
