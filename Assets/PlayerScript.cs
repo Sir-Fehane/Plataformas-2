@@ -81,6 +81,7 @@ public class PlayerScript : MonoBehaviour
                 }
                 else
                 {
+                    soundScript.PlayAudioPlayerDies();.
                     animator.SetTrigger("delete");
                 }
             }

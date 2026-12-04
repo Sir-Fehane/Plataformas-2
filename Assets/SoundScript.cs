@@ -39,6 +39,7 @@ public class SoundScript : MonoBehaviour
 
     public void PlayAudioMeta()
     {
+        if (audio_musica != null) audio_musica.Stop();
         audio_sfx.PlayOneShot(audioClips[6]);
     }
     

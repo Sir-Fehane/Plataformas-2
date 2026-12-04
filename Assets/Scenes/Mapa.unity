@@ -467,6 +467,7 @@ MonoBehaviour:
   flagLevel3: {fileID: 1481531192}
   flagLevel4: {fileID: 1595220313}
   textNivel: {fileID: 1442002470}
+  soundScript: {fileID: 0}
 --- !u!1 &663331978
 GameObject:
   m_ObjectHideFlags: 0
@@ -3579,6 +3580,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1282953261720694533, guid: 66473210867f6cd4a8f1e5a5782aed86, type: 3}
+      propertyPath: audioClips.Array.size
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1282953261720694533, guid: 66473210867f6cd4a8f1e5a5782aed86, type: 3}
+      propertyPath: 'audioClips.Array.data[7]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 3ce2161b59fbddfd8bd53077a7d4aa24, type: 3}
+    - target: {fileID: 1282953261720694533, guid: 66473210867f6cd4a8f1e5a5782aed86, type: 3}
+      propertyPath: 'audioClips.Array.data[8]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 219e3f27c1f86e343924f51a82b1d810, type: 3}
     - target: {fileID: 1987572968226336878, guid: 66473210867f6cd4a8f1e5a5782aed86, type: 3}
       propertyPath: m_Resource
       value: 
