@@ -97,6 +97,7 @@ public class MapaClass : MonoBehaviour
             {
                 level_select = 2;
                 actualizarTextoNivel();
+                soundScript.PlayAudioMoveLevel();
 
                 transform.position = new Vector2(-2.5f, 1.8f);
             }
@@ -114,7 +115,7 @@ public class MapaClass : MonoBehaviour
             {
                 level_select = 1;
                 actualizarTextoNivel();
-
+                soundScript.PlayAudioMoveLevel();
                 transform.position = new Vector2(-5.5f, 1.8f);
             }
 
@@ -123,7 +124,7 @@ public class MapaClass : MonoBehaviour
             {
                 level_select = 3;
                 actualizarTextoNivel();
-
+                soundScript.PlayAudioMoveLevel();
                 transform.position = new Vector2(0.5f, 1.8f);
             }
 
@@ -140,7 +141,7 @@ public class MapaClass : MonoBehaviour
             {
                 level_select = 2;
                 actualizarTextoNivel();
-
+                soundScript.PlayAudioMoveLevel();
                 transform.position = new Vector2(-2.5f, 1.8f);
             }
 
@@ -149,7 +150,7 @@ public class MapaClass : MonoBehaviour
             {
                 level_select = 4;
                 actualizarTextoNivel();
-
+                soundScript.PlayAudioMoveLevel();
                 transform.position = new Vector2(3.5f, 1.8f);
             }
 
@@ -166,7 +167,7 @@ public class MapaClass : MonoBehaviour
             {
                 level_select = 3;
                 actualizarTextoNivel();
-
+                soundScript.PlayAudioMoveLevel();
                 transform.position = new Vector2(0.5f, 1.8f);
             }
 

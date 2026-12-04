@@ -46,4 +46,8 @@ public class SoundScript : MonoBehaviour
     {
         audio_sfx.PlayOneShot(audioClips[7]);
     }
+    public void PlayAudioMoveLevel()
+    {
+        audio_sfx.PlayOneShot(audioClips[8]);
+    }
 }
